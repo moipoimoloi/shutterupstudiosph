@@ -14,7 +14,9 @@
   }
 
   * { border-color: hsl(var(--border)); }
-  html { scroll-behavior: smooth; }
+  /* Lenis owns anchor smoothing now — CSS smooth scroll fights with it and
+     produces jitter, so this is intentionally `auto`. */
+  html { scroll-behavior: auto; }
   body {
     background-color: hsl(var(--background));
     color: hsl(var(--foreground));
